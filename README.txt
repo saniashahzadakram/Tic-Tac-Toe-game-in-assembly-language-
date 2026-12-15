@@ -1,9 +1,9 @@
 TIC TAC TOE GAME - 8086 ASSEMBLY LANGUAGE PROJECT
 Computer Organization and Assembly Language-Lab (INIS-2204)
 
-Group: Rehan / Ramza / Shahzad
-Roll No: INFT251103046 / INFT251103047 / INFT251103048
-Submitted To: Hafiza Esha Shahid
+Group: Rehan / Hadiya Tabbasum / Sania Shahzad
+Roll No: INFT251103046 / INFT251103038 / INFT251103005
+Submitted To: Mr.Huzaifa Maqbool 
 
 FOLDER CONTENTS
   Source_Code/tic_tac_toe.asm          - Complete program code
