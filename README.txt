@@ -1,5 +1,5 @@
 TIC TAC TOE GAME - 8086 ASSEMBLY LANGUAGE PROJECT
-Computer Organization and Assembly Language-Lab (INIS-2204)
+Data Structure and Algorithms-Lab (INIS-2201)
 
 Group: Rehan / Hadiya Tabbasum / Sania Shahzad
 Roll No: INFT251103046 / INFT251103038 / INFT251103005
