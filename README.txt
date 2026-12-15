@@ -3,7 +3,7 @@ Data Structure and Algorithms-Lab (INIS-2201)
 
 Group: Rehan / Hadiya Tabbasum / Sania Shahzad
 Roll No: INFT251103046 / INFT251103038 / INFT251103005
-Submitted To: Mr.Huzaifa Maqbool 
+Submitted To: Mr.Huzaifa Maqbool .
 
 FOLDER CONTENTS
   Source_Code/tic_tac_toe.asm          - Complete program code
